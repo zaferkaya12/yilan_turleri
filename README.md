@@ -1,0 +1,1 @@
+Bu program görsellerdeki yılan türlerini belirler ve belirlenen yılan türü hakkında kısa bilgiler verir. Bu programın hedef kitlesi ise yılanlara ve yılan türlerine ya da hayvanlarla ilgili araştırma yapanları kapsamaktadır. Proje yapılırken Google Techable Mahine ve Google Colab'den yararlanılmıştır.
